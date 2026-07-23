@@ -1,0 +1,57 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  background: #101010;
+  cursor: crosshair;
+}
+
+#scene {
+  position: fixed;
+  inset: 0;
+  display: block;
+  width: 100vw;
+  height: 100vh;
+}
+
+.badge {
+  position: fixed;
+  left: 24px;
+  bottom: 20px;
+  pointer-events: none;
+  user-select: none;
+  font-family: "SF Mono", "Fira Code", ui-monospace, Menlo, monospace;
+  color: #9a9a9a;
+  mix-blend-mode: difference;
+}
+
+.badge h1 {
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: #e8e8e8;
+}
+
+.badge p {
+  margin-top: 4px;
+  font-size: 11px;
+  letter-spacing: 0.04em;
+}
+
+/* lil-gui tweaks */
+.lil-gui {
+  --background-color: rgba(16, 16, 16, 0.92);
+  --widget-color: #2a2a2a;
+  --hover-color: #3a3a3a;
+  --focus-color: #4a4a4a;
+  --font-family: "SF Mono", "Fira Code", ui-monospace, Menlo, monospace;
+  --font-size: 11px;
+}

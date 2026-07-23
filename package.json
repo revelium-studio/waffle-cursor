@@ -1,0 +1,9 @@
+{
+  "name": "waffle-cursor",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Speed-reactive ASCII/waffle cursor trail effect with GUI controls",
+  "scripts": {
+    "dev": "npx serve ."
+  }
+}
